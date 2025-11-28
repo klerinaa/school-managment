@@ -1,0 +1,6 @@
+1 1
+1,klerina,24,
+COURSES
+1,test,34
+GRADES
+0 
